@@ -1,6 +1,6 @@
 [project]
 name = "fast-fourier-transform-py"
-version = "0.1.1"
+version = "0.1.2"
 description = "FFT, convolution, and polynomial multiplication in pure Python."
 requires-python = ">=3.10"
 dependencies = []
